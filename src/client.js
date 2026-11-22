@@ -26,14 +26,14 @@ const FORBIDDEN_DIR = /((Desktop|桌面)$|(Downloads?|下载(夹)?)$|^(\/tmp|\/p
 const isForbiddenDir = (dir) => HOME_EXACT.test(dir) || FORBIDDEN_DIR.test(dir)
 
 export const META = {
-  title: '小凝宝 VwfPal · 血管性血友病 3 型工作台',
-  panelTitle: '小凝宝 VwfPal · 血管性血友病 3 型工作台',
+  title: '小友宝 VwfPal · 血管性血友病 3 型工作台',
+  panelTitle: '小友宝 VwfPal · 血管性血友病 3 型工作台',
   icon: '🩸',
   repository: 'https://github.com/xyb-openharness-dsh-plugins/vwd-type3-workbench',
   description: '本机优先的血管性血友病 3 型（VWD3）黏膜与关节深部出血记录、VWF:Ag/VWF:RCo/FVIII:C 与常规凝血/血常规/铁代谢趋势（可比组不合并）、含 VWF/FVIII 浓缩物输注与抗纤溶用药按次登记、复诊准备工作台（合成演示）',
   audience: '血管性血友病 3 型患者与授权照护者',
   requirements: '本机数据整理；不做诊断、不给处置建议、不做出血判定，判断由用户与其医生做出。',
-  author: '小凝宝社区贡献者',
+  author: '小友宝社区贡献者',
 }
 
 export const CLIENT_NAME = 'vwd-type3-workbench'
@@ -215,7 +215,7 @@ export function buildPanel(React, layout, host) {
 
   function onboardingPrompt() {
     return [
-      '你正在协助我使用「小凝宝 VwfPal · 血管性血友病 3 型工作台」。它只整理本机资料，不做诊断、不给处置建议、不做出血判定。',
+      '你正在协助我使用「小友宝 VwfPal · 血管性血友病 3 型工作台」。它只整理本机资料，不做诊断、不给处置建议、不做出血判定。',
       '里面是我自己记录的黏膜与关节深部出血发作与止血经过、VWF:Ag/VWF:RCo/FVIII:C 与常规凝血/血常规/铁代谢检查、含 VWF/FVIII 浓缩物输注与抗纤溶用药登记、日常用药与复诊问题清单。',
       '分工：你帮我汇总已记录的内容、指出缺项；判断和处置由我和我的医生决定。',
       '没有记录的项请写“没有”，不要补写或推测；标了私密的内容不要复述。',

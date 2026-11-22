@@ -1,4 +1,4 @@
-# 交互路径设计 · 小凝宝 VwfPal（血管性血友病 3 型工作台 · 28 号 IP1–IP11）
+# 交互路径设计 · 小友宝 VwfPal（血管性血友病 3 型工作台 · 28 号 IP1–IP11）
 
 > **签认状态**：v0.2 无人值守自动签认（待晨审追认），与 `prototypes/v0.2/` 路由与 DOM 文本逐字对齐（Q1 / IP1）。
 > **参考基准（Q2）**：小粉宝 `breast-cancer-workbench/prototypes/v0.4/`（首页 hero、五 Tab 逻辑、3D 翻转指标卡、最近报告表、设置三 tab）与小橙宝 `aml-workbench/prototypes/v0.2/`（视口锁高 `#main` 内滚、右侧 35% AI 面板、心理负担线、事件泳道）；风格对齐 `squamous-cell-skin-cancer-workbench`（治愈暖纸 + keycap 按钮 + 原型风格预览选择器）。

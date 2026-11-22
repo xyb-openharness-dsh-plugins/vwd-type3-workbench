@@ -1,4 +1,4 @@
-# 小凝宝 VwfPal（VWD3 血管性血友病 3 型工作台）· 独立体检报告（D2）· 2026-11-22
+# 小友宝 VwfPal（VWD3 血管性血友病 3 型工作台）· 独立体检报告（D2）· 2026-11-22
 
 - 审查对象：`/Users/qinxiaoqiang/Downloads/vwd-type3-workbench`（`VERSION 0.1.0`，原型 `prototypes/v0.2/`，开发版 `public/ + dsh/ + lib/`）
 - 审查依据：`xyb-workbench-starter/prompts/FAMILY-INSPECTOR.md`（八组 A–H 逐条）+ `prompts/USER-ACCEPTANCE-AUTOFIX.md`
@@ -29,7 +29,7 @@
 | # | 项 | 结论 | 证据 |
 | --- | --- | --- | --- |
 | A1 | 声明条（原型态深底模拟声明；产线态 `migrate-public.mjs` 剥离） | 通过 | `prototypes/v0.2/index.html:13-16` 模拟声明条；`public/index.html` 已由 `migrate-public.mjs` 替换为开发版横幅 |
-| A2 | 品牌块（Logo `凝` + 中文品牌名 `小凝宝` + `VwfPal · 血管性血友病 3 型`） | 通过 | `prototypes/v0.2/index.html:19`、`src/client.js` 标题一致 |
+| A2 | 品牌块（Logo `友` + 中文品牌名 `小友宝` + `VwfPal · 血管性血友病 3 型`） | 通过 | `prototypes/v0.2/index.html:19`、`src/client.js` 标题一致 |
 | A3 | 档案卡（头像首字 + 两行 + 切换列表 + 新建我的档案） | 通过 | `prototypes/v0.2/index.html:20-24`、`app.js:1765-1820` 含 `is_demo` 区分与新建档案写库 |
 | A4 | 导航选中态（浅底 pill + 3px 竖条）+ 家族脚注 | 通过 | `prototypes/v0.2/style.css:75-78`（`aria-current="page"` + `::before` 3px）；`index.html:27`「小 X 宝家族」 |
 | A5 | 首屏大状态卡 + 医生行动计划原话 + 原型外观切换器 | 通过 | 状态大字 30px（`style.css:144`）；医生原话 `app.js:230-235`；原型期 `SHOW_STYLE_PICKER=true` 渲染 `[data-style-picker]`，产线 `public/app.js` 剥离为 `false`（`test/ui-parity.test.mjs` 双向断言通过） |

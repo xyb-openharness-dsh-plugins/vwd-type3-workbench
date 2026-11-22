@@ -1,8 +1,8 @@
-# MORNING-REVIEW · 2026-11-22 晨审报告（血管性血友病 3 型工作台 · 小凝宝 VwfPal）
+# MORNING-REVIEW · 2026-11-22 晨审报告（血管性血友病 3 型工作台 · 小友宝 VwfPal）
 
 ## 一、一句话结论
 
-自动认领《86 个罕见病病种诊疗指南（2025 年版）》#84「血管性血友病 3 型」（[issue #92](https://github.com/xyb-openharness-dsh-plugins/.github/issues/92) `claim`+`claimed` 机器人回执）并走完 `vwd-type3-workbench` M0–M9 与 D1–D4：`npm run check` exit=0 / `npm test` 43/43 / `npm run audit` 44/44 / 三探针 58·10·13 全绿且 `--self-test` 全部验红 / 任务 B 原生 AI 面板九条契约一次验证合规 / `v0.1.1` 已打包安装到本机 DSH Desktop profile（`check-profile` 本仓 1/1 通过，全量 61/63）；宿主重启后的真机点按（V3）按纪律标「未验证 / 待人工」。
+自动认领《86 个罕见病病种诊疗指南（2025 年版）》#84「血管性血友病 3 型」（[issue #92](https://github.com/xyb-openharness-dsh-plugins/.github/issues/92) `claim`+`claimed` 机器人回执）并走完 `vwd-type3-workbench` M0–M9 与 D1–D4：`npm run check` exit=0 / `npm test` 43/43 / `npm run audit` 44/44 / 三探针 58·10·13 全绿且 `--self-test` 全部验红 / 任务 B 原生 AI 面板九条契约一次验证合规 / 品牌定名为「小友宝」（小友宝 VwfPal）/ `v0.1.2` 已打包安装到本机 DSH Desktop profile（`check-profile` 本仓 1/1 通过，全量 61/63）；宿主重启后的真机点按（V3）按纪律标「未验证 / 待人工」。
 
 ## 二、原型与开发版审查入口
 
@@ -24,8 +24,8 @@
 
 ## 四、待用户决策项（最多 3 项，默认值见 `docs/DEV-REQUIREMENTS.md` §五）
 
-1. **品牌与视觉定稿（D-1 / D-7 / D2-A9）**：当前默认品牌名「小凝宝 VwfPal」（slug: `vwd3`），产线构建默认采用治愈暖纸（Healing Paper）+ 按钮变体 C（键帽微立体 `keycap`）；原型页保留外观切换器供挑款，是否改用其他按钮变体/色调或调整设置三 tab 命名请拍板。
-2. **M7 发版与 M8 BACKLOG 回填授权**：`v0.1.1` Release 草稿（`docs/release-draft/RELEASE-NOTES-0.1.1.md`）与 `.github/BACKLOG.md` #84 状态回填 PR 步骤（`docs/release-draft/BACKLOG-PR-STEPS.md`）已就绪冻结，确认后即可打 tag 发 Release 并提 PR。
+1. **品牌与视觉定稿（D-1 / D-7 / D2-A9）**：当前默认品牌名「小友宝 VwfPal」（slug: `vwd3`），产线构建默认采用治愈暖纸（Healing Paper）+ 按钮变体 C（键帽微立体 `keycap`）；原型页保留外观切换器供挑款，是否改用其他按钮变体/色调或调整设置三 tab 命名请拍板。
+2. **M7 发版与 M8 BACKLOG 回填授权**：`v0.1.2` Release 草稿（`docs/release-draft/RELEASE-NOTES-0.1.2.md`）与 `.github/BACKLOG.md` #84 状态回填 PR 步骤（`docs/release-draft/BACKLOG-PR-STEPS.md`）已就绪冻结，确认后即可打 tag 发 Release 并提 PR。
 3. **V3 宿主重启真机点按与脚手架回流推送**：请完整退出并重开 DSH Desktop 后点按验证「AI 对话」「配置目录」「新建我的档案」3 条真机交互；同时确认是否将 `xyb-workbench-starter` 本地回流 commit 推送至远端。
 
 ## 五、未验证与异常记录

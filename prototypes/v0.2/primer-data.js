@@ -3,7 +3,7 @@
  * 来源一律取 docs/SOURCES-LEDGER.md 的真实条目（S 编号写进 note）；未核实的如实标。
  */
 window.DISEASE_PRIMER = {
-  brand: '小凝宝',
+  brand: '小友宝',
   name: '血管性血友病 3 型',
   en: 'Von Willebrand Disease Type 3（VWD3）',
   updated: '2026-11-22（0 临床审核 · M1 调研口径 · 待晨审追认）',

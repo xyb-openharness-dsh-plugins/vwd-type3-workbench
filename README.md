@@ -1,9 +1,9 @@
-# 小凝宝 VwfPal · 血管性血友病 3 型工作台（VWD3 工作台）
+# 小友宝 VwfPal · 血管性血友病 3 型工作台（VWD3 工作台）
 
 血管性血友病 3 型（Von Willebrand Disease Type 3，VWD3）患者与照护者的本机病程资料工作台：把散落的黏膜与关节/肌肉双相出血发作记录、含 VWF 因子替代输注（与同种抗体/输注反应记录）及氨甲环酸等辅助用药、VWF/FVIII 因子与凝血/血常规/铁代谢四组化验检查整理成可核对、可回溯的出血时间轴，并整理成就诊能带着走的问题清单。**只做信息整理与就诊准备，不做诊断、不给治疗建议、不做出血严重度判定。**
 
 - 认领：[issue #92](https://github.com/xyb-openharness-dsh-plugins/.github/issues/92)（claim+claimed，bot 回执 2026-11-22）
-- 版本：v0.1.1 · 状态：开发版（MinerU 全链接通）（V2/V3 装机验证见 docs/signoffs/）
+- 版本：v0.1.2 · 状态：开发版（MinerU 全链接通）（V2/V3 装机验证见 docs/signoffs/）
 - 家族口径：出血—止血事件表达（非肿瘤固定出口）；0 访谈 · 0 临床审核如实声明（docs/USER-RESEARCH.md）
 
 ## 疾病概要

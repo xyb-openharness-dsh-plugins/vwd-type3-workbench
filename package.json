@@ -1,6 +1,6 @@
 {
   "name": "@xyb-community/vwd-type3-workbench",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "血管性血友病 3 型（VWD3，血浆 VWF 几乎完全缺失伴继发性 FVIII 严重缺乏）患者与照护者的本机病程资料工作台：把散落的黏膜与关节深部出血发作记录、含 VWF/FVIII 浓缩物输注与抗纤溶用药、VWF:Ag/VWF:RCo/FVIII:C 与常规凝血/血常规/铁代谢检查整理成可核对、可回溯的出血时间轴，并整理成就诊能带着走的问题清单。",
   "private": true,
   "type": "module",
