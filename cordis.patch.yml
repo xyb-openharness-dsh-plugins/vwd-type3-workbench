@@ -1,0 +1,6 @@
+- insert:
+    - id: vwd3-main
+      name: "@xyb-community/vwd-type3-workbench"
+      # 接线前置：宿主把业务资料根目录指向 dshHomePath('vwd3')
+      config:
+        root: !!js dshHomePath('vwd3')

@@ -1,0 +1,41 @@
+{
+  "topic": "von willebrand disease type 3",
+  "year": "2026",
+  "snapshotDate": "2026-11-22",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "血管性血友病",
+      "note": "中文标准名"
+    },
+    {
+      "keyword": "Von Willebrand Disease",
+      "note": "英文标准名"
+    },
+    {
+      "keyword": "Type 3 von Willebrand",
+      "note": "3 型精确检索"
+    },
+    {
+      "keyword": "von Willebrand factor",
+      "note": "VWF 因子检索（去重靠登记号）"
+    }
+  ],
+  "perSourceLimit": 200,
+  "recordCount": 468,
+  "dbCount": 468,
+  "sourceStatusRows": 24,
+  "honesty": {
+    "offlineCorpora": "ChiCTR/CDE/CTV 离线语料仅胰腺癌覆盖；血管性血友病 3 型只依赖在线通道终态，见 source_statuses 表",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "a4ea27dff5c9d660182d26ad81603cb0688428786cc72240034b571147520243"
+    },
+    "vwd3_trials_2026.sqlite": {
+      "sha256": "d96362fa8c9243fbcf66519ea40f4fed34004c866ee0e69954c38fae5417c666"
+    }
+  }
+}
